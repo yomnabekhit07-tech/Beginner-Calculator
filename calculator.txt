@@ -1,0 +1,6 @@
+﻿Build started at 3:15 PM...
+1>------ Build started: Project: calculator, Configuration: Debug x64 ------
+1>  calculator.cpp
+1>  calculator.vcxproj -> C:\Users\YOMNA\OneDrive\c++\.vs\c++\CopilotIndices\18.0.934.24903\calculator\x64\Debug\calculator.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 3:15 PM and took 02.000 seconds ==========
